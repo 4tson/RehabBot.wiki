@@ -1,0 +1,12 @@
+#bot token, refer to discord developer portal for instructions on how to get this
+token=
+#guild id, refer to discord developer portal for instructions on how to get this
+guild-id=
+
+#database connection information
+db.url=
+db.username=
+db.password=
+
+#boolean that defines whether to ping users when the bot is up and ready for use
+announce-up=
